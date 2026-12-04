@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">مراقب سرعه الانترنت</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">القياس</string>
+    <string name="nav_test">الاختبار</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Live Meter Screen -->
+    <string name="live_title">مراقب السرعة المباشر</string>
+    <string name="download_label">التحميل</string>
+    <string name="upload_label">الرفع</string>
+    <string name="peak_label">الأعلى</string>
+    <string name="avg_label">المتوسط</string>
+    <string name="total_speed_label">إجمالي التدفق</string>
+    <string name="chart_title_60s">مخطط السرعة المباشر (٦٠ ثانية)</string>
+    <string name="today_usage_title">استهلاك اليوم</string>
+    <string name="wifi_label">واي فاي</string>
+    <string name="mobile_label">بيانات الهاتف</string>
+    <string name="total_label">الإجمالي</string>
+    <string name="status_connected_wifi">متصل عبر Wi-Fi</string>
+    <string name="status_connected_cellular">متصل عبر بيانات الهاتف</string>
+    <string name="status_connected_ethernet">متصل عبر الإيثرنت</string>
+    <string name="status_connected_vpn">متصل عبر VPN</string>
+    <string name="status_disconnected">غير متصل بالإنترنت</string>
+    <string name="monitor_active">المراقبة نشطة</string>
+    <string name="monitor_paused">المراقبة متوقفة</string>
+    <string name="toggle_notification_on">تشغيل الإشعار المباشر</string>
+    <string name="toggle_notification_off">إيقاف الإشعار المباشر</string>
+    <string name="notification_permission_banner_title">عرض السرعة في شريط الإشعارات</string>
+    <string name="notification_permission_banner_desc">اسمح بالإشعارات لعرض سرعة التحميل والرفع مباشرة في شريط الحالة أثناء استخدام التطبيقات الأخرى.</string>
+    <string name="grant_permission">تفعيل الإذن</string>
+    <string name="link_speed_format">سرعة الربط: %s</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">سرعة الإنترنت المباشرة</string>
+    <string name="notif_channel_desc">يعرض سرعة التحميل والرفع في الوقت الفعلي واستهلاك البيانات اليومي</string>
+    <string name="notif_action_stop">إيقاف</string>
+    <string name="notif_offline_title">لا يوجد اتصال بالإنترنت</string>
+
+    <!-- Speed Test Screen -->
+    <string name="speed_test_title">اختبار سرعة الاتصال</string>
+    <string name="speed_test_subtitle">قياس حقيقي لسرعة التحميل والرفع وزمن الاستجابة</string>
+    <string name="start_test">بدء الاختبار</string>
+    <string name="stop_test">إيقاف الاختبار</string>
+    <string name="retest">إعادة الاختبار</string>
+    <string name="ping_label">زمن الاستجابة</string>
+    <string name="jitter_label">التذبذب</string>
+    <string name="phase_idle">جاهز لقياس أقصى سرعة لاتصالك</string>
+    <string name="phase_ping">جاري قياس زمن الاستجابة…</string>
+    <string name="phase_download">جاري اختبار سرعة التحميل…</string>
+    <string name="phase_upload">جاري اختبار سرعة الرفع…</string>
+    <string name="phase_done">اكتمل الاختبار بنجاح</string>
+    <string name="phase_error">تعذر إتمام الاختبار. تحقق من الاتصال.</string>
+    <string name="recent_tests_title">الاختبارات السابقة</string>
+    <string name="no_tests_yet">لم يتم إجراء اختبارات سرعة بعد</string>
+
+    <!-- History Screen -->
+    <string name="history_title">سجل استهلاك البيانات</string>
+    <string name="summary_today">اليوم</string>
+    <string name="summary_7days">آخر ٧ أيام</string>
+    <string name="summary_30days">آخر ٣٠ يوماً</string>
+    <string name="chart_7days_title">الاستهلاك اليومي (آخر ٧ أيام)</string>
+    <string name="col_date">التاريخ</string>
+    <string name="col_wifi">واي فاي</string>
+    <string name="col_mobile">الهاتف</string>
+    <string name="col_total">الإجمالي</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="clear_history_confirm_title">مسح سجل الاستهلاك؟</string>
+    <string name="clear_history_confirm_msg">سيتم حذف جميع بيانات الاستهلاك اليومي المسجلة نهائياً.</string>
+    <string name="confirm">تأكيد</string>
+    <string name="cancel">إلغاء</string>
+    <string name="empty_history_title">لا يوجد سجل استهلاك بعد</string>
+    <string name="empty_history_desc">يتم تسجيل استهلاك Wi-Fi وبيانات الهاتف تلقائياً كل يوم أثناء عمل المراقب.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="section_units">وحدات القياس</string>
+    <string name="unit_bytes">بايت/ثانية (KB/s, MB/s)</string>
+    <string name="unit_bits">بت/ثانية (Kbps, Mbps)</string>
+    <string name="section_notification">إشعار شريط الحالة</string>
+    <string name="pref_live_notif">تفعيل الإشعار المباشر في الخلفية</string>
+    <string name="pref_live_notif_desc">تشغيل خدمة المراقبة المستمرة لعرض السرعة في شريط الإشعارات</string>
+    <string name="pref_show_usage_in_notif">عرض استهلاك اليوم في الإشعار</string>
+    <string name="pref_show_usage_in_notif_desc">إظهار إجمالي Wi-Fi وبيانات الهاتف أسفل سرعة الاتصال</string>
+    <string name="pref_hide_when_offline">تنبيه هادئ عند انقطاع الاتصال</string>
+    <string name="pref_hide_when_offline_desc">تخفيف عرض الإشعار عندما لا يتوفر اتصال بالإنترنت</string>
+    <string name="section_appearance">المظهر</string>
+    <string name="theme_system">تلقائي (حسب النظام)</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="reset_session_peaks">تصفير أعلى سرعة في الجلسة</string>
+    <string name="session_peaks_reset_done">تم تصفير إحصائيات الجلسة</string>
+    <string name="section_language">لغة التطبيق</string>
+    <string name="lang_arabic">العربية (Arabic)</string>
+    <string name="lang_english">الإنجليزية (English)</string>
+    <string name="section_developer">نبذة عن المطور</string>
+    <string name="pref_developer_info">عن المطور</string>
+    <string name="pref_developer_info_desc">معلومات المطور والموقع الإلكتروني الرسمي</string>
+    <string name="developer_dialog_title">نبذة عن المطور</string>
+    <string name="developer_name_label">المطور:</string>
+    <string name="developer_name">عباس الذاري</string>
+    <string name="developer_website_label">الموقع الإلكتروني:</string>
+    <string name="developer_website">https://speed.is-great.net/</string>
+    <string name="open_website">زيارة الموقع الإلكتروني</string>
+    <string name="close">إغلاق</string>
+    <string name="section_exit_app">إغلاق التطبيق</string>
+    <string name="exit_app_title">الخروج من التطبيق نهائياً</string>
+    <string name="exit_app_desc">إيقاف خدمة المراقبة وإغلاق التطبيق تماماً</string>
+    <string name="exit_app_confirm_title">الخروج من التطبيق نهائياً؟</string>
+    <string name="exit_app_confirm_msg">سيتم إيقاف خدمة مراقبة السرعة في الخلفية وإغلاق التطبيق بالكامل.</string>
+    <string name="exit_app_confirm_btn">خروج نهائي</string>
+    <string name="section_data_limit">حد استهلاك البيانات والتنبيهات</string>
+    <string name="pref_data_limit_enable">تفعيل تنبيهات حد الاستهلاك</string>
+    <string name="pref_data_limit_enable_desc">إرسال إشعار تلقائي عند الوصول إلى 80% أو 100% من الحد المحدد</string>
+    <string name="period_daily">يومي</string>
+    <string name="period_monthly">شهري</string>
+    <string name="scope_mobile_only">بيانات الهاتف فقط</string>
+    <string name="scope_all_data">الكل (Wi-Fi + الهاتف)</string>
+    <string name="current_limit_format">الحد الحالي: %1$s • %2$s</string>
+    <string name="edit_limit">ضبط الحد</string>
+    <string name="reset_alert_cycle">إعادة تعيين تنبيهات الدورة الحالية</string>
+    <string name="alert_cycle_reset_done">تم إعادة تعيين حالة التنبيهات للدورة الحالية</string>
+    <string name="pref_auto_start_boot">التشغيل التلقائي بعد إعادة تشغيل الهاتف</string>
+    <string name="pref_auto_start_boot_desc">إبقاء عداد السرعة ظاهراً في الشريط العلوي تلقائياً عند تشغيل الجهاز</string>
+    <string name="statusbar_speed_mode_title">قيمة العداد في شريط الحالة العلوي (جوار الساعة)</string>
+    <string name="statusbar_mode_download">التحميل فقط (↓)</string>
+    <string name="statusbar_mode_total">الإجمالي (↓ + ↑)</string>
+    <string name="theme_auto_short">تلقائي</string>
+</resources>

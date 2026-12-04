@@ -1,0 +1,6 @@
+{
+  "name": "عداد السرعة",
+  "description": "تطبيق لقياس وعرض سرعة التحميل والرفع للإنترنت في الوقت الفعلي مع إشعار مباشر وسجل الاستهلاك اليومي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

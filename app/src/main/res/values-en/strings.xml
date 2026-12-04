@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Internet Speed Monitor</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">Meter</string>
+    <string name="nav_test">Test</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Live Meter Screen -->
+    <string name="live_title">Live Speed Monitor</string>
+    <string name="download_label">Download</string>
+    <string name="upload_label">Upload</string>
+    <string name="peak_label">Peak</string>
+    <string name="avg_label">Average</string>
+    <string name="total_speed_label">Total Flow</string>
+    <string name="chart_title_60s">Live Speed Chart (60s)</string>
+    <string name="today_usage_title">Today\'s Usage</string>
+    <string name="wifi_label">Wi-Fi</string>
+    <string name="mobile_label">Mobile Data</string>
+    <string name="total_label">Total</string>
+    <string name="status_connected_wifi">Connected via Wi-Fi</string>
+    <string name="status_connected_cellular">Connected via Cellular Data</string>
+    <string name="status_connected_ethernet">Connected via Ethernet</string>
+    <string name="status_connected_vpn">Connected via VPN</string>
+    <string name="status_disconnected">No Internet Connection</string>
+    <string name="monitor_active">Monitoring Active</string>
+    <string name="monitor_paused">Monitoring Paused</string>
+    <string name="toggle_notification_on">Enable Live Notification</string>
+    <string name="toggle_notification_off">Disable Live Notification</string>
+    <string name="notification_permission_banner_title">Show Speed in Status Bar</string>
+    <string name="notification_permission_banner_desc">Allow notifications to display download and upload speed in the status bar while using other apps.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="link_speed_format">Link Speed: %s</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Live Internet Speed</string>
+    <string name="notif_channel_desc">Displays real-time download/upload speed and daily data usage</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_offline_title">No Internet Connection</string>
+
+    <!-- Speed Test Screen -->
+    <string name="speed_test_title">Connection Speed Test</string>
+    <string name="speed_test_subtitle">Real-time measurement of download, upload, and latency</string>
+    <string name="start_test">Start Test</string>
+    <string name="stop_test">Stop Test</string>
+    <string name="retest">Retest</string>
+    <string name="ping_label">Ping</string>
+    <string name="jitter_label">Jitter</string>
+    <string name="phase_idle">Ready to test maximum connection speed</string>
+    <string name="phase_ping">Testing latency...</string>
+    <string name="phase_download">Testing download speed...</string>
+    <string name="phase_upload">Testing upload speed...</string>
+    <string name="phase_done">Test completed successfully</string>
+    <string name="phase_error">Test failed. Check connection.</string>
+    <string name="recent_tests_title">Recent Tests</string>
+    <string name="no_tests_yet">No speed tests conducted yet</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Data Usage History</string>
+    <string name="summary_today">Today</string>
+    <string name="summary_7days">Last 7 Days</string>
+    <string name="summary_30days">Last 30 Days</string>
+    <string name="chart_7days_title">Daily Usage (Last 7 Days)</string>
+    <string name="col_date">Date</string>
+    <string name="col_wifi">Wi-Fi</string>
+    <string name="col_mobile">Mobile</string>
+    <string name="col_total">Total</string>
+    <string name="clear_history">Clear History</string>
+    <string name="clear_history_confirm_title">Clear Usage History?</string>
+    <string name="clear_history_confirm_msg">All recorded daily usage data will be permanently deleted.</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="empty_history_title">No Usage History</string>
+    <string name="empty_history_desc">Wi-Fi and mobile data usage is recorded automatically each day while monitoring.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="section_units">Speed Units</string>
+    <string name="unit_bytes">Bytes/sec (KB/s, MB/s)</string>
+    <string name="unit_bits">Bits/sec (Kbps, Mbps)</string>
+    <string name="section_notification">Status Bar Notification</string>
+    <string name="pref_live_notif">Enable background live notification</string>
+    <string name="pref_live_notif_desc">Run continuous monitoring service to show speed in notifications</string>
+    <string name="pref_show_usage_in_notif">Show today\'s usage in notification</string>
+    <string name="pref_show_usage_in_notif_desc">Display Wi-Fi and Mobile total under speed</string>
+    <string name="pref_hide_when_offline">Quiet alert when offline</string>
+    <string name="pref_hide_when_offline_desc">Minimize notification when offline</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="reset_session_peaks">Reset Session Peak Speeds</string>
+    <string name="session_peaks_reset_done">Session peak stats reset</string>
+    <string name="section_language">App Language</string>
+    <string name="lang_arabic">العربية (Arabic)</string>
+    <string name="lang_english">English</string>
+    <string name="section_developer">About Developer</string>
+    <string name="pref_developer_info">About Developer</string>
+    <string name="pref_developer_info_desc">Developer information &amp; official website</string>
+    <string name="developer_dialog_title">About Developer</string>
+    <string name="developer_name_label">Developer:</string>
+    <string name="developer_name">Abbas Al-Dhari</string>
+    <string name="developer_website_label">Website:</string>
+    <string name="developer_website">https://speed.is-great.net/</string>
+    <string name="open_website">Visit Official Website</string>
+    <string name="close">Close</string>
+    <string name="section_exit_app">Exit Application</string>
+    <string name="exit_app_title">Exit App Completely</string>
+    <string name="exit_app_desc">Stop monitoring service and exit application completely</string>
+    <string name="exit_app_confirm_title">Exit App Completely?</string>
+    <string name="exit_app_confirm_msg">The background speed monitoring service will stop and the app will close completely.</string>
+    <string name="exit_app_confirm_btn">Exit Now</string>
+    <string name="section_data_limit">Data Usage Limit &amp; Alerts</string>
+    <string name="pref_data_limit_enable">Enable data limit alerts</string>
+    <string name="pref_data_limit_enable_desc">Send automatic notifications at 80% and 100% of your limit</string>
+    <string name="period_daily">Daily</string>
+    <string name="period_monthly">Monthly</string>
+    <string name="scope_mobile_only">Mobile data only</string>
+    <string name="scope_all_data">All (Wi-Fi + Mobile)</string>
+    <string name="current_limit_format">Current limit: %1$s • %2$s</string>
+    <string name="edit_limit">Set Limit</string>
+    <string name="reset_alert_cycle">Reset current cycle alerts</string>
+    <string name="alert_cycle_reset_done">Alert state reset for current cycle</string>
+    <string name="pref_auto_start_boot">Auto-start after device reboot</string>
+    <string name="pref_auto_start_boot_desc">Keep the speed meter active in the status bar automatically on boot</string>
+    <string name="statusbar_speed_mode_title">Status bar speed value (next to clock)</string>
+    <string name="statusbar_mode_download">Download only (↓)</string>
+    <string name="statusbar_mode_total">Total (↓ + ↑)</string>
+    <string name="theme_auto_short">Auto</string>
+</resources>
